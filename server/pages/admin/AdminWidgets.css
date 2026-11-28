@@ -127,14 +127,14 @@ button:not([class]):focus-visible {
 }
 
 .btn-danger {
-    background: var(--adm-danger);
-    border-color: var(--adm-danger);
+    background: #5b6475;
+    border-color: #5b6475;
     color: #fff;
 }
 
 .btn-danger:hover {
-    background: var(--adm-danger-hover);
-    border-color: var(--adm-danger-hover);
+    background: var(--adm-danger);
+    border-color: var(--adm-danger);
 }
 
 .btn-sm {
