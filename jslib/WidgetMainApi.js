@@ -772,7 +772,11 @@ showRawFunctionWarning : function(funcname) {
             console.trace();
         }
 
-        console.log(`**Warning**, use of raw function ${funcname} is deprecated and may be removed in future version, please use W.${funcname}`);            
+        // These legacy raw functions moved to W; all others moved to U
+        const W_FUNCS = ["getItemList", "buildItem", "haveItem", "haveTable", "lookupItem", "getWidgetTableList", "newBasicId"];
+        const nspace = W_FUNCS.includes(funcname) ? "W" : "U";
+
+        console.log(`**Warning**, use of raw function ${funcname} is deprecated and may be removed in future version, please use ${nspace}.${funcname}`);
     }
 
     W.__RAW_DEP_WARNING_COUNT++;

@@ -75,7 +75,8 @@ function setPageComponent(selectedid)
 {
     // Warning: this might be non-compliant for old browsers.
     const complist = Array.from(document.getElementsByClassName("page_component"));
-    
+    let foundit = false;
+
     complist.forEach(function(citem) {
         
         if(citem.id != selectedid)
@@ -88,7 +89,7 @@ function setPageComponent(selectedid)
         foundit = true;
     });
     
-    massert(foundit, "Failed to find page_component element with ID " + selectedid);
+    U.massert(foundit, "Failed to find page_component element with ID " + selectedid);
 }
 
 // Hide element with given ID
